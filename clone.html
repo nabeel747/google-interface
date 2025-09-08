@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>Google Clone</title>
+</head>
+
+<body>
+    <nav>
+        <div class="w-full px-4 py-4">
+            <div class="w-full flex justify-end items-center space-x-5">
+                <a  class="cursor-pointer">Gmail</a>
+                <a  class="cursor-pointer">Images</a>
+                <img class="cursor-pointer" src="lab.svg" alt="">
+                <img class="cursor-pointer" src="apps.svg" alt="">
+                <img class="cursor-pointer" src="profile.svg" alt="">
+            </div>
+
+
+        </div>
+    </nav>
+
+    <main class="flex justify-center items-center flex-col mt-14">
+        <img class="w-70 mb-5" src="https://pngimg.com/d/google_PNG19644.png" alt="">
+        <div class="w-full max-w-2xl">
+            <div class="relative">
+                <input type="text" class="w-full bg-white border-0 px-5 py-3 pl-12 rounded-full
+        shadow-[0_1px_6px_rgba(32,33,36,0.28)] focus:outline-none" placeholder="Search google or type a url">
+                <img class="absolute left-3 top-3" src="search.svg" alt="">
+                <img class="absolute right-12 top-3 " src="mic.svg" alt="">
+                <img class="absolute right-3 top-3" src="camera.svg" alt="">
+
+
+                <div class="flex justify-center items-center gap-0">
+                    <div class="flex justify-center items-center flex-col mt-6 hover:bg-gray-300 size-28 hover:rounded-[5px] hover:transition-all duration-300 hover:cursor-pointer">
+                        <div class="bg-gray-200 size-12 rounded-full">
+                            <img class="pl-2" src="download.png" alt="">
+                        </div>
+                        <p class="mt-4 text-sm">Web Store</p>
+                    </div>
+                    <div class="flex justify-center items-center flex-col mt-6 hover:bg-gray-300 size-28 hover:rounded-[5px] hover:transition-all duration-300 hover:cursor-pointer">
+                        <div class="bg-[#d3e3fd] size-12 rounded-full hover:rounded-2xl">
+                            <img class="pt-3 pl-3" src="plus.svg" alt="">
+                        </div>
+                        <p class="mt-4 text-sm">Add Shortcut</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="w-full px-4 py-4 mt-20">
+         <div class="w-full flex justify-end items-center space-x-5">
+                <button class="font-normal text-[13px] text-[#041E49] px-4 py-2 justify-center items-center flex gap-1 bg-[#d3e3fd] rounded-full text hover:bg-[#d3e3fd] cursor-pointer"><img src="pen.svg" alt="">Customize Chrome</button>
+            </div>
+           </div> 
+    </footer>
+
+</body>
+</html>

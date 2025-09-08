@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+@layer components{
+    .img-gallery{
+        @apply w-80 rounded hover:scale-110 hover:transition duration-1000 hover:border-2 hover:brightness-110
+    }
+    .heading-1{
+        @apply text-4xl text-slate-900 text-center font-bold p-4 md:text-6xl
+    }
+    .placeholder-text{
+        @apply px-5
+    }
+}
